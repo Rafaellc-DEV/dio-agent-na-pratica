@@ -78,20 +78,26 @@ Edite este README pelo lápis, role até aqui e cole (Ctrl+V) um print de cada p
 
 ### Configure
 
-_Cole o print do DIO Agent se apresentando._
+<img width="446" height="120" alt="image" src="https://github.com/user-attachments/assets/05bc0818-d039-41ac-9c2c-78c5fa53e51e" />
 
 ### Estudar
 
-_Cole o print da explicação._
+<img width="440" height="383" alt="image" src="https://github.com/user-attachments/assets/dab7aa19-7dc0-4d25-b0ad-0ead7abd0188" />
 
 ### Praticar
 
-_Cole o print da dica que destravou você._
+<img width="479" height="308" alt="image" src="https://github.com/user-attachments/assets/30fd1052-e69f-45a5-b93c-fee77c10d52d" />
+
 
 ### Planejar
 
-_Cole o print do seu plano de estudos._
+<img width="468" height="371" alt="image" src="https://github.com/user-attachments/assets/4a5e4c10-a034-4503-96fc-e85992cc6c58" />
+
+### Bônus
+
+<img width="464" height="343" alt="image" src="https://github.com/user-attachments/assets/fc4802d8-c632-448e-8cb5-36c339591852" />
+
 
 ### Como foi para você
 
-_Conte em poucas linhas como foi usar o DIO Agent pela primeira vez._
+Foi uma boa experiência. Ver um chatbot usando um contexto próprio como fonte de consulta deixou as respostas mais úteis e direto ao ponto para os meus estudos na DIO.
